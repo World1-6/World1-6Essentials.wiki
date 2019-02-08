@@ -1,4 +1,4 @@
-# First off the Java Docs are here https://andrew121410.github.io/World1-6Essentials/
+1. 1. # First off the Java Docs are here https://andrew121410.github.io/World1-6Essentials/
 
 ## In World1-6Essentials there's mutable API's
 
