@@ -18,4 +18,4 @@ Example: to get the player's key use keyapi.giveKeyReturn
 Example: `this.ymlManger = new CustomYmlManger();
         this.ymlManger.setup("shit.yml");
         this.ymlManger.saveConfig();
-        this.ymlManger.reloadConfig();`
+        this.ymlManger.reloadConfig();`1. 
